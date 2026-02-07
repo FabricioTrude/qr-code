@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #240c37, #5a2f77);
+}
+.container {
+  background-color: #fff;
+  height: 260px;
+  width: 400px;
+  border-radius: 1rem;
+  padding: 20px;
+  transition: 0.2s;
+  &.active{
+    height: 680px;
+  }
+}
+#qr-header {
+  text-align: center;
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  p {
+    color: #444;
+    font-size: 0.9rem;
+  }
+}
+#qr-form {
+  margin: 20px 15px;
+  input,
+  button {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 1rem;
+    font-size: 0.9rem;
+  }
+  input {
+    border: 1px solid #777;
+    padding: 10px 15px;
+  }
+  button {
+    background-color: #35134a;
+    color: #fff;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: 0.4s;
+    &:hover {
+      opacity: 1;
+    }
+  }
+}
+#qr-code{
+    display: flex;
+    opacity: 0;
+    border: 1px solid #ccc;
+    padding: 30px 0;
+    margin: 20px 15px;
+    justify-content: center;
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+.container.active #qr-code{
+    opacity: 1;
+}
+#qr-actions {
+  display: grid;
+  gap: 10px;
+  margin: 0 15px;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: 0.5s;
+  pointer-events: none;
+  button {
+    height: 45px;
+    border: none;
+    border-radius: 0.9rem;
+    background-color: #35134a;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    opacity: 0.95;
+    transition: 0.3s;
+    &:hover {
+      opacity: 1;
+    }
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}
+#download-pdf-btn{
+  margin-bottom: 1rem;
+}
+.container.active #qr-actions {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}

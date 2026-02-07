@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+      defer
+    ></script>
+    <script src="js/scripts.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header id="qr-header">
+        <h1>QR Code Generator</h1>
+        <p>Insert a Text or URL to generate a QR Code</p>
+      </header>
+      <div id="qr-form">
+        <input type="text" placeholder="Type a Text or URLQ" />
+        <button>Generate QR Code</button>
+      </div>
+      <a id="qr-code" href="#" target="_blank">
+        <img src="img/qrcode.png" alt="QR Code Sample" crossorigin="anonymous" />
+      </a>
+      <div id="qr-actions">
+        <button id="copy-btn" type="button" disabled>Copy QR</button>
+        <button id="download-png-btn" type="button" disabled>Download PNG</button>
+        <button id="download-pdf-btn" type="button" disabled>Download PDF</button>
+      </div>
+    </div>
+  </body>
+</html>
